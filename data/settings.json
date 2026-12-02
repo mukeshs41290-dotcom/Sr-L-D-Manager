@@ -1,0 +1,38 @@
+{
+  "geminiModel": "gemini-4-hydrogen",
+  "sampleSettingLabel": "Multi-site retail organisation",
+  "dataNotice": "Fictional sample data",
+  "demoMode": true,
+  "systemPaused": false,
+  "pausedWorkers": {
+    "W01": false,
+    "W02": false,
+    "W03": false,
+    "W04": false,
+    "W05": false,
+    "W06": false,
+    "W07": false,
+    "W08": false,
+    "W09": false,
+    "W11": false
+  },
+  "w03EffortRates": {
+    "instructor_led": {
+      "min": 20,
+      "max": 50
+    },
+    "basic_elearning": {
+      "min": 40,
+      "max": 90
+    },
+    "interactive": {
+      "min": 90,
+      "max": 200
+    },
+    "microlearning": {
+      "min": 40,
+      "max": 100
+    }
+  },
+  "updatedAt": "2026-12-02T09:23:21.285Z"
+}

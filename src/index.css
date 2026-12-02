@@ -1,0 +1,483 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg-app: #0B1220;
+  --bg-chrome: #0E1729;
+  --bg-card: #131D31;
+  --bg-card-featured-top: #16233D;
+  --bg-raised: #1B2740;
+  --border-subtle: #26344F;
+  --border-control: #5B6B8C;
+
+  /* Text */
+  --text-primary: #E6EDF7;
+  --text-secondary: #A9B6CC;
+  --text-muted: #8C9BB5;
+  --accent-link: #6EA8FE;
+
+  /* Actions */
+  --action-primary: #2563EB;
+  --action-primary-hover: #1D4ED8;
+  --action-primary-text: #FFFFFF;
+
+  /* Status */
+  --status-green: #34D399;
+  --status-green-tint: rgba(52, 211, 153, 0.14);
+  --status-green-border: rgba(52, 211, 153, 0.35);
+
+  --status-amber: #FBBF24;
+  --status-amber-tint: rgba(251, 191, 36, 0.14);
+  --status-amber-border: rgba(251, 191, 36, 0.35);
+
+  --status-red: #F87171;
+  --status-red-tint: rgba(248, 113, 113, 0.14);
+  --status-red-border: rgba(248, 113, 113, 0.35);
+
+  --status-neutral: #94A3B8;
+  --status-neutral-tint: rgba(148, 163, 184, 0.14);
+  --status-neutral-border: rgba(148, 163, 184, 0.35);
+
+  --status-blue: #6EA8FE;
+  --status-blue-tint: rgba(110, 168, 254, 0.14);
+  --status-blue-border: rgba(110, 168, 254, 0.35);
+
+  /* Charts */
+  --chart-series-1: #4F8CFF;
+  --chart-series-2: #22D3EE;
+  --chart-series-3: #A78BFA;
+  --chart-series-4: #F472B6;
+  --chart-target: #94A3B8;
+  --chart-grid: #26344F;
+  --chart-axis: #A9B6CC;
+
+  /* Single-hue Blue Heatmap / Skills Matrix (Levels 0-4) */
+  --heat-0-bg: #131D31;
+  --heat-1-bg: rgba(79, 140, 255, 0.16);
+  --heat-2-bg: rgba(79, 140, 255, 0.28);
+  --heat-3-bg: rgba(37, 99, 235, 0.44);
+  --heat-4-bg: rgba(37, 99, 235, 0.68);
+
+  /* Depth & Shadows */
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.40), 0 8px 24px rgba(0, 0, 0, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --shadow-card-hover: 0 12px 32px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --shadow-modal: 0 20px 48px rgba(0, 0, 0, 0.55);
+  --shadow-header-scroll: 0 8px 24px rgba(0, 0, 0, 0.40);
+  --backdrop-dim: rgba(5, 9, 18, 0.72);
+
+  /* Geometry */
+  --radius-card: 12px;
+  --radius-control: 8px;
+}
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-app: var(--bg-app);
+  --color-chrome: var(--bg-chrome);
+  --color-card: var(--bg-card);
+  --color-raised: var(--bg-raised);
+  --color-subtle: var(--border-subtle);
+  --color-control: var(--border-control);
+
+  --color-ink: var(--text-primary);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
+  --color-accent: var(--accent-link);
+
+  --color-primary: var(--action-primary);
+  --color-primary-hover: var(--action-primary-hover);
+
+  --color-status-green: var(--status-green);
+  --color-status-amber: var(--status-amber);
+  --color-status-red: var(--status-red);
+  --color-status-neutral: var(--status-neutral);
+  --color-status-blue: var(--status-blue);
+
+  --color-chart-1: var(--chart-series-1);
+  --color-chart-2: var(--chart-series-2);
+  --color-chart-3: var(--chart-series-3);
+  --color-chart-4: var(--chart-series-4);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--text-primary);
+    background-color: var(--bg-app);
+    color-scheme: dark;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg-app);
+    color: var(--text-primary);
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    color: var(--text-primary);
+    text-wrap: balance;
+    letter-spacing: -0.015em;
+  }
+
+  /* Consistent accessible focus ring: 2px #6EA8FE with 2px offset */
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2px solid var(--accent-link);
+    outline-offset: 2px;
+  }
+
+  /* Dark native form controls, dropdowns, and date pickers */
+  input,
+  select,
+  textarea {
+    color-scheme: dark;
+    background-color: var(--bg-chrome);
+    color: var(--text-primary);
+    border-color: var(--border-control);
+    border-radius: var(--radius-control);
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--text-muted);
+  }
+
+  option {
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+  }
+
+  /* Dark scrollbars */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-subtle) var(--bg-app);
+  }
+
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: var(--bg-app);
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: var(--border-subtle);
+    border-radius: 9999px;
+    border: 2px solid var(--bg-app);
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: var(--border-control);
+  }
+}
+
+/* Semantic Design System Surfaces & Primitives */
+@layer components {
+  .ds-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+  }
+
+  .ds-card-featured {
+    background: linear-gradient(180deg, var(--bg-card-featured-top) 0%, var(--bg-card) 100%);
+    border: 1px solid var(--border-subtle);
+    border-top: 2px solid var(--action-primary);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+  }
+
+  .ds-card-interactive {
+    transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 150ms ease;
+  }
+
+  .ds-card-interactive:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card-hover);
+    border-color: var(--border-control);
+  }
+
+  .ds-raised {
+    background-color: var(--bg-raised);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-modal);
+  }
+
+  .ds-modal {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-modal);
+  }
+
+  .ds-backdrop {
+    background-color: var(--backdrop-dim);
+  }
+
+  .ds-header-scrolled {
+    box-shadow: var(--shadow-header-scroll);
+  }
+
+  /* Actions */
+  .ds-btn-primary {
+    background-color: var(--action-primary);
+    color: var(--action-primary-text);
+    border: 1px solid transparent;
+    border-radius: var(--radius-control);
+    transition: background-color 150ms ease, opacity 150ms ease;
+  }
+
+  .ds-btn-primary:hover:not(:disabled) {
+    background-color: var(--action-primary-hover);
+  }
+
+  .ds-btn-primary:disabled {
+    background-color: var(--bg-raised);
+    color: var(--text-muted);
+    border-color: var(--border-subtle);
+    cursor: not-allowed;
+  }
+
+  .ds-btn-secondary {
+    background-color: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--border-control);
+    border-radius: var(--radius-control);
+    transition: background-color 150ms ease, border-color 150ms ease, opacity 150ms ease;
+  }
+
+  .ds-btn-secondary:hover:not(:disabled) {
+    background-color: var(--bg-raised);
+  }
+
+  .ds-btn-secondary:disabled {
+    opacity: 0.55;
+    color: var(--text-muted);
+    border-color: var(--border-subtle);
+    cursor: not-allowed;
+  }
+
+  .ds-input {
+    background-color: var(--bg-chrome);
+    color: var(--text-primary);
+    border: 1px solid var(--border-control);
+    border-radius: var(--radius-control);
+  }
+
+  .ds-input:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  /* Status Badges: 14% tint, 1px 35% border, status color text, icon + text */
+  .ds-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.25rem 0.625rem;
+    border-radius: 8px;
+    border-width: 1px;
+    border-style: solid;
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .ds-badge-green {
+    background-color: var(--status-green-tint);
+    border-color: var(--status-green-border);
+    color: var(--status-green);
+  }
+
+  .ds-badge-amber {
+    background-color: var(--status-amber-tint);
+    border-color: var(--status-amber-border);
+    color: var(--status-amber);
+  }
+
+  .ds-badge-red {
+    background-color: var(--status-red-tint);
+    border-color: var(--status-red-border);
+    color: var(--status-red);
+  }
+
+  .ds-badge-neutral {
+    background-color: var(--status-neutral-tint);
+    border-color: var(--status-neutral-border);
+    color: var(--status-neutral);
+  }
+
+  .ds-badge-blue {
+    background-color: var(--status-blue-tint);
+    border-color: var(--status-blue-border);
+    color: var(--status-blue);
+  }
+
+  /* Status Alert Callout Panels */
+  .ds-alert-red {
+    background-color: var(--status-red-tint);
+    border: 1px solid var(--status-red-border);
+    color: var(--text-primary);
+    border-radius: var(--radius-card);
+  }
+
+  .ds-alert-amber {
+    background-color: var(--status-amber-tint);
+    border: 1px solid var(--status-amber-border);
+    color: var(--text-primary);
+    border-radius: var(--radius-card);
+  }
+
+  .ds-alert-green {
+    background-color: var(--status-green-tint);
+    border: 1px solid var(--status-green-border);
+    color: var(--text-primary);
+    border-radius: var(--radius-card);
+  }
+
+  .ds-alert-blue {
+    background-color: var(--status-blue-tint);
+    border: 1px solid var(--status-blue-border);
+    color: var(--text-primary);
+    border-radius: var(--radius-card);
+  }
+
+  /* Code, JSON, and Prompt Blocks */
+  .ds-code-block {
+    background-color: var(--bg-chrome);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-control);
+    color: var(--text-primary);
+    font-family: var(--font-mono);
+  }
+
+  /* Tables */
+  .ds-table {
+    width: 100%;
+    text-align: left;
+    border-collapse: collapse;
+  }
+
+  .ds-table thead tr {
+    background-color: var(--bg-raised);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .ds-table th {
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  .ds-table tbody tr {
+    border-bottom: 1px solid var(--border-subtle);
+    transition: background-color 120ms ease;
+  }
+
+  .ds-table tbody tr:last-child {
+    border-bottom: 0;
+  }
+
+  .ds-table tbody tr:hover {
+    background-color: var(--bg-raised);
+  }
+
+  /* Single-Hue Blue Heatmap / Skills Matrix Levels */
+  .ds-heat-0 {
+    background-color: var(--heat-0-bg);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-muted);
+  }
+
+  .ds-heat-1 {
+    background-color: var(--heat-1-bg);
+    border: 1px solid rgba(79, 140, 255, 0.30);
+    color: var(--text-primary);
+  }
+
+  .ds-heat-2 {
+    background-color: var(--heat-2-bg);
+    border: 1px solid rgba(79, 140, 255, 0.42);
+    color: var(--text-primary);
+  }
+
+  .ds-heat-3 {
+    background-color: var(--heat-3-bg);
+    border: 1px solid rgba(110, 168, 254, 0.55);
+    color: var(--text-primary);
+  }
+
+  .ds-heat-4 {
+    background-color: var(--heat-4-bg);
+    border: 1px solid rgba(110, 168, 254, 0.75);
+    color: #FFFFFF;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .ds-card-interactive:hover {
+    transform: none !important;
+  }
+}
+
+@media print {
+  @page {
+    margin: 16mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  .print\:hidden {
+    display: none !important;
+  }
+
+  .print-report-surface {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+  }
+
+  .print-report-surface * {
+    color: #0f172a !important;
+    background: transparent !important;
+    border-color: #cbd5e1 !important;
+  }
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "D01",
+    "owner": "W01",
+    "mode": "DRAFT",
+    "level": "L2",
+    "duty": "Learning strategy linked to business goals"
+  },
+  {
+    "id": "D02",
+    "owner": "W01",
+    "mode": "DRAFT",
+    "level": "L2",
+    "duty": "Priorities, roadmap and annual calendar"
+  },
+  {
+    "id": "D03",
+    "owner": "W01",
+    "mode": "DRAFT",
+    "level": "L2",
+    "duty": "Business cases"
+  },
+  {
+    "id": "D04",
+    "owner": "W01",
+    "mode": "ASSIST",
+    "level": "L1",
+    "duty": "Stakeholder management and demand backlog"
+  },
+  {
+    "id": "D05",
+    "owner": "W01",
+    "mode": "DRAFT",
+    "level": "L1",
+    "duty": "Change, communication and adoption"
+  },
+  {
+    "id": "D06",
+    "owner": "W02",
+    "mode": "DRAFT",
+    "level": "L1",
+    "duty": "Training needs analysis and root cause"
+  },
+  {
+    "id": "D07",
+    "owner": "W02",
+    "mode": "DRAFT",
+    "level": "L1",
+    "duty": "Competency framework and skills matrix"
+  },
+  {
+    "id": "D08",
+    "owner": "W02",
+    "mode": "DRAFT",
+    "level": "L1",
+    "duty": "Prioritise gaps and agree success measures"
+  },
+  {
+    "id": "D09",
+    "owner": "W03",
+    "mode": "DRAFT",
+    "level": "L1",
+    "duty": "Objectives and design document"
+  },
+  {
+    "id": "D10",
+    "owner": "W03",
+    "mode": "DRAFT",
+    "level": "L1",
+    "duty": "Storyboards, lesson plans and materials"
+  },
+  {
+    "id": "D11",
+    "owner": "W03",
+    "mode": "DRAFT",
+    "level": "L1",
+    "duty": "Assessments"
+  },
+  {
+    "id": "D12",
+    "owner": "W03",
+    "mode": "ASSIST",
+    "level": "L1",
+    "duty": "Pilot and revision"
+  },
+  {
+    "id": "D13",
+    "owner": "W04",
+    "mode": "ASSIST",
+    "level": "L1",
+    "duty": "Delivery kits and facilitation"
+  },
+  {
+    "id": "D14",
+    "owner": "W04",
+    "mode": "ASSIST",
+    "level": "L1",
+    "duty": "Train the trainer and certification evidence"
+  },
+  {
+    "id": "D15",
+    "owner": "W04",
+    "mode": "ASSIST",
+    "level": "L1",
+    "duty": "Observation and calibration"
+  },
+  {
+    "id": "D16",
+    "owner": "W04",
+    "mode": "DRAFT",
+    "level": "L1",
+    "duty": "Learner and manager follow-ups"
+  },
+  {
+    "id": "D17",
+    "owner": "W05",
+    "mode": "DRAFT",
+    "level": "L2",
+    "duty": "LMS requirements, selection and setup"
+  },
+  {
+    "id": "D18",
+    "owner": "W05",
+    "mode": "DRAFT",
+    "level": "L1",
+    "duty": "Course publishing, learning paths, enrolment rules"
+  },
+  {
+    "id": "D19",
+    "owner": "W05",
+    "mode": "ASSIST",
+    "level": "L1",
+    "duty": "Platform administration and data quality"
+  },
+  {
+    "id": "D20",
+    "owner": "W05",
+    "mode": "DRAFT",
+    "level": "L2",
+    "duty": "Integrations and AI learning tools"
+  },
+  {
+    "id": "D21",
+    "owner": "W06",
+    "mode": "DRAFT",
+    "level": "L1",
+    "duty": "Success measures and four-level evaluation"
+  },
+  {
+    "id": "D22",
+    "owner": "W06",
+    "mode": "DRAFT",
+    "level": "L1",
+    "duty": "Return on investment"
+  },
+  {
+    "id": "D23",
+    "owner": "W06",
+    "mode": "AUTO",
+    "level": "L0",
+    "duty": "Dashboards and reporting drafts (sharing needs L1)"
+  },
+  {
+    "id": "D24",
+    "owner": "W07",
+    "mode": "DRAFT",
+    "level": "L1",
+    "duty": "Leadership pipeline programmes"
+  },
+  {
+    "id": "D25",
+    "owner": "W07",
+    "mode": "ASSIST",
+    "level": "L1",
+    "duty": "Development plans and coaching"
+  },
+  {
+    "id": "D26",
+    "owner": "W07",
+    "mode": "ASSIST",
+    "level": "L2",
+    "duty": "Succession evidence and readiness gaps"
+  },
+  {
+    "id": "D27",
+    "owner": "W08",
+    "mode": "DRAFT",
+    "level": "L1",
+    "duty": "Team goals, work allocation and stand-ups"
+  },
+  {
+    "id": "D28",
+    "owner": "W08",
+    "mode": "ASSIST",
+    "level": "L1",
+    "duty": "One-to-ones, reviews and team capability"
+  },
+  {
+    "id": "D29",
+    "owner": "W09",
+    "mode": "DRAFT",
+    "level": "L2",
+    "duty": "Budget planning and tracking"
+  },
+  {
+    "id": "D30",
+    "owner": "W09",
+    "mode": "ASSIST",
+    "level": "L2",
+    "duty": "Vendor selection, contracts and scorecards"
+  },
+  {
+    "id": "D31",
+    "owner": "W10",
+    "mode": "AUTO",
+    "level": "L0",
+    "duty": "Mandatory training matrix, expiry and audit trail (changes need L2)"
+  },
+  {
+    "id": "D32",
+    "owner": "W10",
+    "mode": "DRAFT",
+    "level": "L1",
+    "duty": "Content governance, privacy and responsible AI"
+  }
+]

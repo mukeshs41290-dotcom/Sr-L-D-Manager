@@ -1,0 +1,2890 @@
+{
+  "data_label": "Fictional sample data",
+  "organisation_setting": "Multi-site retail organisation",
+  "months": [
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "sites": [
+    {
+      "site_id": "SITE-01",
+      "name": "North Retail Park (Fictional)"
+    },
+    {
+      "site_id": "SITE-02",
+      "name": "Midlands High Street (Fictional)"
+    },
+    {
+      "site_id": "SITE-03",
+      "name": "South Flagship Store (Fictional)"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "P001",
+      "role": "Store Associate",
+      "site_id": "SITE-01",
+      "join_date": "2026-06-04",
+      "certified_date": "2026-07-28"
+    },
+    {
+      "person_id": "P002",
+      "role": "Store Associate",
+      "site_id": "SITE-02",
+      "join_date": "2026-07-07",
+      "certified_date": "2026-09-03"
+    },
+    {
+      "person_id": "P003",
+      "role": "Shift Supervisor",
+      "site_id": "SITE-03",
+      "join_date": "2026-08-10",
+      "certified_date": "2026-10-09"
+    },
+    {
+      "person_id": "P004",
+      "role": "Stock Controller",
+      "site_id": "SITE-01",
+      "join_date": "2026-09-13",
+      "certified_date": "2026-11-14"
+    },
+    {
+      "person_id": "P005",
+      "role": "Customer Service Advisor",
+      "site_id": "SITE-02",
+      "join_date": "2026-10-16",
+      "certified_date": "2026-12-19"
+    },
+    {
+      "person_id": "P006",
+      "role": "Department Lead",
+      "site_id": "SITE-03",
+      "join_date": "2026-11-19",
+      "certified_date": "2027-01-24"
+    },
+    {
+      "person_id": "P007",
+      "role": "Store Associate",
+      "site_id": "SITE-01",
+      "join_date": "2026-06-02",
+      "certified_date": "2026-08-09"
+    },
+    {
+      "person_id": "P008",
+      "role": "Store Associate",
+      "site_id": "SITE-02",
+      "join_date": "2026-07-05",
+      "certified_date": "2026-09-13"
+    },
+    {
+      "person_id": "P009",
+      "role": "Shift Supervisor",
+      "site_id": "SITE-03",
+      "join_date": "2026-08-08",
+      "certified_date": "2026-10-19"
+    },
+    {
+      "person_id": "P010",
+      "role": "Stock Controller",
+      "site_id": "SITE-01",
+      "join_date": "2026-09-11",
+      "certified_date": "2026-11-26"
+    },
+    {
+      "person_id": "P011",
+      "role": "Customer Service Advisor",
+      "site_id": "SITE-02",
+      "join_date": "2026-10-14",
+      "certified_date": "2026-12-16"
+    },
+    {
+      "person_id": "P012",
+      "role": "Department Lead",
+      "site_id": "SITE-03",
+      "join_date": "2026-11-17",
+      "certified_date": "2027-01-23"
+    },
+    {
+      "person_id": "P013",
+      "role": "Store Associate",
+      "site_id": "SITE-01",
+      "join_date": "2026-06-20",
+      "certified_date": "2026-08-13"
+    },
+    {
+      "person_id": "P014",
+      "role": "Store Associate",
+      "site_id": "SITE-02",
+      "join_date": "2026-07-03",
+      "certified_date": "2026-08-30"
+    },
+    {
+      "person_id": "P015",
+      "role": "Shift Supervisor",
+      "site_id": "SITE-03",
+      "join_date": "2026-08-06",
+      "certified_date": "2026-10-05"
+    },
+    {
+      "person_id": "P016",
+      "role": "Stock Controller",
+      "site_id": "SITE-01",
+      "join_date": "2026-09-09",
+      "certified_date": "2026-11-10"
+    },
+    {
+      "person_id": "P017",
+      "role": "Customer Service Advisor",
+      "site_id": "SITE-02",
+      "join_date": "2026-10-12",
+      "certified_date": "2026-12-15"
+    },
+    {
+      "person_id": "P018",
+      "role": "Department Lead",
+      "site_id": "SITE-03",
+      "join_date": "2026-11-15",
+      "certified_date": "2027-01-20"
+    },
+    {
+      "person_id": "P019",
+      "role": "Store Associate",
+      "site_id": "SITE-01",
+      "join_date": "2026-06-18",
+      "certified_date": "2026-08-25"
+    },
+    {
+      "person_id": "P020",
+      "role": "Store Associate",
+      "site_id": "SITE-02",
+      "join_date": "2026-07-01",
+      "certified_date": "2026-09-09"
+    },
+    {
+      "person_id": "P021",
+      "role": "Shift Supervisor",
+      "site_id": "SITE-03",
+      "join_date": "2026-08-04",
+      "certified_date": "2026-10-15"
+    },
+    {
+      "person_id": "P022",
+      "role": "Stock Controller",
+      "site_id": "SITE-01",
+      "join_date": "2026-09-07",
+      "certified_date": "2026-11-22"
+    },
+    {
+      "person_id": "P023",
+      "role": "Customer Service Advisor",
+      "site_id": "SITE-02",
+      "join_date": "2026-10-10",
+      "certified_date": "2026-12-12"
+    },
+    {
+      "person_id": "P024",
+      "role": "Department Lead",
+      "site_id": "SITE-03",
+      "join_date": "2026-11-13",
+      "certified_date": "2027-01-19"
+    },
+    {
+      "person_id": "P025",
+      "role": "Store Associate",
+      "site_id": "SITE-01",
+      "join_date": "2026-06-16",
+      "certified_date": "2026-08-09"
+    },
+    {
+      "person_id": "P026",
+      "role": "Store Associate",
+      "site_id": "SITE-02",
+      "join_date": "2026-07-19",
+      "certified_date": "2026-09-15"
+    },
+    {
+      "person_id": "P027",
+      "role": "Shift Supervisor",
+      "site_id": "SITE-03",
+      "join_date": "2026-08-02",
+      "certified_date": "2026-10-01"
+    },
+    {
+      "person_id": "P028",
+      "role": "Stock Controller",
+      "site_id": "SITE-01",
+      "join_date": "2026-09-05",
+      "certified_date": "2026-11-06"
+    },
+    {
+      "person_id": "P029",
+      "role": "Customer Service Advisor",
+      "site_id": "SITE-02",
+      "join_date": "2026-10-08",
+      "certified_date": "2026-12-11"
+    },
+    {
+      "person_id": "P030",
+      "role": "Department Lead",
+      "site_id": "SITE-03",
+      "join_date": "2026-11-11",
+      "certified_date": "2027-01-16"
+    },
+    {
+      "person_id": "P031",
+      "role": "Store Associate",
+      "site_id": "SITE-01",
+      "join_date": "2026-06-14",
+      "certified_date": "2026-08-21"
+    },
+    {
+      "person_id": "P032",
+      "role": "Store Associate",
+      "site_id": "SITE-02",
+      "join_date": "2026-07-17",
+      "certified_date": "2026-09-25"
+    },
+    {
+      "person_id": "P033",
+      "role": "Shift Supervisor",
+      "site_id": "SITE-03",
+      "join_date": "2026-08-20",
+      "certified_date": "2026-10-31"
+    },
+    {
+      "person_id": "P034",
+      "role": "Stock Controller",
+      "site_id": "SITE-01",
+      "join_date": "2026-09-03",
+      "certified_date": "2026-11-18"
+    },
+    {
+      "person_id": "P035",
+      "role": "Customer Service Advisor",
+      "site_id": "SITE-02",
+      "join_date": "2026-10-06",
+      "certified_date": "2026-12-08"
+    },
+    {
+      "person_id": "P036",
+      "role": "Department Lead",
+      "site_id": "SITE-03",
+      "join_date": "2026-11-09",
+      "certified_date": "2027-01-15"
+    },
+    {
+      "person_id": "P037",
+      "role": "Store Associate",
+      "site_id": "SITE-01",
+      "join_date": "2026-06-12",
+      "certified_date": "2026-08-05"
+    },
+    {
+      "person_id": "P038",
+      "role": "Store Associate",
+      "site_id": "SITE-02",
+      "join_date": "2026-07-15",
+      "certified_date": "2026-09-11"
+    },
+    {
+      "person_id": "P039",
+      "role": "Shift Supervisor",
+      "site_id": "SITE-03",
+      "join_date": "2026-08-18",
+      "certified_date": "2026-10-17"
+    },
+    {
+      "person_id": "P040",
+      "role": "Stock Controller",
+      "site_id": "SITE-01",
+      "join_date": "2026-09-01",
+      "certified_date": "2026-11-02"
+    },
+    {
+      "person_id": "P041",
+      "role": "Customer Service Advisor",
+      "site_id": "SITE-02",
+      "join_date": "2026-10-04",
+      "certified_date": "2026-12-07"
+    },
+    {
+      "person_id": "P042",
+      "role": "Department Lead",
+      "site_id": "SITE-03",
+      "join_date": "2026-11-07",
+      "certified_date": "2027-01-12"
+    },
+    {
+      "person_id": "P043",
+      "role": "Store Associate",
+      "site_id": "SITE-01",
+      "join_date": "2026-06-10",
+      "certified_date": "2026-08-17"
+    },
+    {
+      "person_id": "P044",
+      "role": "Store Associate",
+      "site_id": "SITE-02",
+      "join_date": "2026-07-13",
+      "certified_date": "2026-09-21"
+    },
+    {
+      "person_id": "P045",
+      "role": "Shift Supervisor",
+      "site_id": "SITE-03",
+      "join_date": "2026-08-16",
+      "certified_date": "2026-10-27"
+    },
+    {
+      "person_id": "P046",
+      "role": "Stock Controller",
+      "site_id": "SITE-01",
+      "join_date": "2026-09-19",
+      "certified_date": "2026-12-04"
+    },
+    {
+      "person_id": "P047",
+      "role": "Customer Service Advisor",
+      "site_id": "SITE-02",
+      "join_date": "2026-10-02",
+      "certified_date": "2026-12-04"
+    },
+    {
+      "person_id": "P048",
+      "role": "Department Lead",
+      "site_id": "SITE-03",
+      "join_date": "2026-11-05",
+      "certified_date": "2027-01-11"
+    },
+    {
+      "person_id": "P049",
+      "role": "Store Associate",
+      "site_id": "SITE-01",
+      "join_date": "2026-06-08",
+      "certified_date": null
+    },
+    {
+      "person_id": "P050",
+      "role": "Store Associate",
+      "site_id": "SITE-02",
+      "join_date": "2026-07-11",
+      "certified_date": null
+    },
+    {
+      "person_id": "P051",
+      "role": "Shift Supervisor",
+      "site_id": "SITE-03",
+      "join_date": "2026-08-14",
+      "certified_date": null
+    },
+    {
+      "person_id": "P052",
+      "role": "Stock Controller",
+      "site_id": "SITE-01",
+      "join_date": "2026-09-17",
+      "certified_date": null
+    },
+    {
+      "person_id": "P053",
+      "role": "Customer Service Advisor",
+      "site_id": "SITE-02",
+      "join_date": "2026-10-20",
+      "certified_date": null
+    },
+    {
+      "person_id": "P054",
+      "role": "Department Lead",
+      "site_id": "SITE-03",
+      "join_date": "2026-11-03",
+      "certified_date": null
+    },
+    {
+      "person_id": "P055",
+      "role": "Store Associate",
+      "site_id": "SITE-01",
+      "join_date": "2026-06-06",
+      "certified_date": null
+    },
+    {
+      "person_id": "P056",
+      "role": "Store Associate",
+      "site_id": "SITE-02",
+      "join_date": "2026-07-09",
+      "certified_date": null
+    },
+    {
+      "person_id": "P057",
+      "role": "Shift Supervisor",
+      "site_id": "SITE-03",
+      "join_date": "2026-08-12",
+      "certified_date": null
+    },
+    {
+      "person_id": "P058",
+      "role": "Stock Controller",
+      "site_id": "SITE-01",
+      "join_date": "2026-09-15",
+      "certified_date": null
+    },
+    {
+      "person_id": "P059",
+      "role": "Customer Service Advisor",
+      "site_id": "SITE-02",
+      "join_date": "2026-10-18",
+      "certified_date": null
+    },
+    {
+      "person_id": "P060",
+      "role": "Department Lead",
+      "site_id": "SITE-03",
+      "join_date": "2026-11-01",
+      "certified_date": null
+    }
+  ],
+  "programmes": [
+    {
+      "programme_id": "PRG-01",
+      "name": "Store Associate Onboarding",
+      "status": "Active",
+      "business_kpi": "90-day retention & checkout accuracy",
+      "baseline": 78,
+      "target": 90,
+      "due_date": "2026-12-15",
+      "direct_cost": 12000,
+      "travel_cost": 2400,
+      "learner_hours": 320,
+      "hourly_cost": 25,
+      "attributable_benefit": 42000,
+      "isolation_method": "Matched control store comparison"
+    },
+    {
+      "programme_id": "PRG-02",
+      "name": "POS Accuracy & Shrink Reduction",
+      "status": "Active",
+      "business_kpi": "Till variance rate",
+      "baseline": 1.8,
+      "target": 0.9,
+      "due_date": "2026-11-30",
+      "direct_cost": 9500,
+      "travel_cost": 1500,
+      "learner_hours": 240,
+      "hourly_cost": 30,
+      "attributable_benefit": 34000,
+      "isolation_method": "Pre/post store trend adjustment"
+    },
+    {
+      "programme_id": "PRG-03",
+      "name": "Shift Supervisor Readiness",
+      "status": "Active",
+      "business_kpi": "Internal supervisor readiness",
+      "baseline": 48,
+      "target": 70,
+      "due_date": "2027-01-31",
+      "direct_cost": 15000,
+      "travel_cost": 3200,
+      "learner_hours": 280,
+      "hourly_cost": 40,
+      "attributable_benefit": 52000,
+      "isolation_method": "Regional manager attribution estimate (conservative 60%)"
+    },
+    {
+      "programme_id": "PRG-04",
+      "name": "Health, Safety & Manual Handling Refresh",
+      "status": "Mandatory",
+      "business_kpi": "Zero overdue safety certifications",
+      "baseline": 94,
+      "target": 98,
+      "due_date": "2026-12-31",
+      "direct_cost": 6000,
+      "travel_cost": 800,
+      "learner_hours": 180,
+      "hourly_cost": 25,
+      "attributable_benefit": 19000,
+      "isolation_method": "Incident rate baseline comparison"
+    },
+    {
+      "programme_id": "PRG-05",
+      "name": "Visual Merchandising Standards",
+      "status": "Active",
+      "business_kpi": "Store audit compliance score",
+      "baseline": 72,
+      "target": 85,
+      "due_date": "2026-12-20",
+      "direct_cost": 8400,
+      "travel_cost": 1600,
+      "learner_hours": 200,
+      "hourly_cost": 28,
+      "attributable_benefit": 25000,
+      "isolation_method": "Pilot vs non-pilot store audit delta"
+    },
+    {
+      "programme_id": "PRG-06",
+      "name": "Peak Season Service Coaching",
+      "status": "Pilot",
+      "business_kpi": "Store customer satisfaction score",
+      "baseline": 81,
+      "target": 88,
+      "due_date": "2026-12-10",
+      "direct_cost": 7000,
+      "travel_cost": 1000,
+      "learner_hours": 160,
+      "hourly_cost": 25,
+      "attributable_benefit": 26000,
+      "isolation_method": ""
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "SES-001",
+      "programme_id": "PRG-01",
+      "date": "2026-06-06",
+      "planned": 4,
+      "delivered": 4,
+      "nominees": 30,
+      "attendees": 24
+    },
+    {
+      "session_id": "SES-002",
+      "programme_id": "PRG-02",
+      "date": "2026-06-14",
+      "planned": 3,
+      "delivered": 3,
+      "nominees": 25,
+      "attendees": 18
+    },
+    {
+      "session_id": "SES-003",
+      "programme_id": "PRG-04",
+      "date": "2026-06-22",
+      "planned": 3,
+      "delivered": 3,
+      "nominees": 25,
+      "attendees": 20
+    },
+    {
+      "session_id": "SES-004",
+      "programme_id": "PRG-01",
+      "date": "2026-07-06",
+      "planned": 4,
+      "delivered": 4,
+      "nominees": 30,
+      "attendees": 23
+    },
+    {
+      "session_id": "SES-005",
+      "programme_id": "PRG-03",
+      "date": "2026-07-14",
+      "planned": 3,
+      "delivered": 2,
+      "nominees": 25,
+      "attendees": 17
+    },
+    {
+      "session_id": "SES-006",
+      "programme_id": "PRG-05",
+      "date": "2026-07-22",
+      "planned": 3,
+      "delivered": 3,
+      "nominees": 25,
+      "attendees": 18
+    },
+    {
+      "session_id": "SES-007",
+      "programme_id": "PRG-02",
+      "date": "2026-08-06",
+      "planned": 4,
+      "delivered": 4,
+      "nominees": 30,
+      "attendees": 23
+    },
+    {
+      "session_id": "SES-008",
+      "programme_id": "PRG-04",
+      "date": "2026-08-14",
+      "planned": 3,
+      "delivered": 3,
+      "nominees": 25,
+      "attendees": 19
+    },
+    {
+      "session_id": "SES-009",
+      "programme_id": "PRG-06",
+      "date": "2026-08-22",
+      "planned": 3,
+      "delivered": 2,
+      "nominees": 25,
+      "attendees": 18
+    },
+    {
+      "session_id": "SES-010",
+      "programme_id": "PRG-01",
+      "date": "2026-09-06",
+      "planned": 4,
+      "delivered": 4,
+      "nominees": 30,
+      "attendees": 22
+    },
+    {
+      "session_id": "SES-011",
+      "programme_id": "PRG-03",
+      "date": "2026-09-14",
+      "planned": 3,
+      "delivered": 3,
+      "nominees": 25,
+      "attendees": 19
+    },
+    {
+      "session_id": "SES-012",
+      "programme_id": "PRG-05",
+      "date": "2026-09-22",
+      "planned": 3,
+      "delivered": 3,
+      "nominees": 25,
+      "attendees": 19
+    },
+    {
+      "session_id": "SES-013",
+      "programme_id": "PRG-02",
+      "date": "2026-10-06",
+      "planned": 4,
+      "delivered": 3,
+      "nominees": 30,
+      "attendees": 22
+    },
+    {
+      "session_id": "SES-014",
+      "programme_id": "PRG-04",
+      "date": "2026-10-14",
+      "planned": 3,
+      "delivered": 3,
+      "nominees": 25,
+      "attendees": 19
+    },
+    {
+      "session_id": "SES-015",
+      "programme_id": "PRG-06",
+      "date": "2026-10-22",
+      "planned": 3,
+      "delivered": 3,
+      "nominees": 25,
+      "attendees": 19
+    },
+    {
+      "session_id": "SES-016",
+      "programme_id": "PRG-01",
+      "date": "2026-11-06",
+      "planned": 4,
+      "delivered": 4,
+      "nominees": 30,
+      "attendees": 22
+    },
+    {
+      "session_id": "SES-017",
+      "programme_id": "PRG-03",
+      "date": "2026-11-14",
+      "planned": 3,
+      "delivered": 2,
+      "nominees": 25,
+      "attendees": 19
+    },
+    {
+      "session_id": "SES-018",
+      "programme_id": "PRG-05",
+      "date": "2026-11-22",
+      "planned": 3,
+      "delivered": 3,
+      "nominees": 25,
+      "attendees": 19
+    }
+  ],
+  "enrolments": [
+    {
+      "person_id": "P001",
+      "programme_id": "PRG-01",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P001",
+      "programme_id": "PRG-04",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P002",
+      "programme_id": "PRG-02",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P002",
+      "programme_id": "PRG-05",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P003",
+      "programme_id": "PRG-03",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P003",
+      "programme_id": "PRG-06",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P004",
+      "programme_id": "PRG-04",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P004",
+      "programme_id": "PRG-01",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P005",
+      "programme_id": "PRG-05",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P005",
+      "programme_id": "PRG-02",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P006",
+      "programme_id": "PRG-06",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P006",
+      "programme_id": "PRG-03",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P007",
+      "programme_id": "PRG-01",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P007",
+      "programme_id": "PRG-04",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P008",
+      "programme_id": "PRG-02",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P008",
+      "programme_id": "PRG-05",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P009",
+      "programme_id": "PRG-03",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P009",
+      "programme_id": "PRG-06",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P010",
+      "programme_id": "PRG-04",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P010",
+      "programme_id": "PRG-01",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P011",
+      "programme_id": "PRG-05",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P011",
+      "programme_id": "PRG-02",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P012",
+      "programme_id": "PRG-06",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P012",
+      "programme_id": "PRG-03",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P013",
+      "programme_id": "PRG-01",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P013",
+      "programme_id": "PRG-04",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P014",
+      "programme_id": "PRG-02",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P014",
+      "programme_id": "PRG-05",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P015",
+      "programme_id": "PRG-03",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P015",
+      "programme_id": "PRG-06",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P016",
+      "programme_id": "PRG-04",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P016",
+      "programme_id": "PRG-01",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P017",
+      "programme_id": "PRG-05",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P017",
+      "programme_id": "PRG-02",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P018",
+      "programme_id": "PRG-06",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P018",
+      "programme_id": "PRG-03",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P019",
+      "programme_id": "PRG-01",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P019",
+      "programme_id": "PRG-04",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P020",
+      "programme_id": "PRG-02",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P020",
+      "programme_id": "PRG-05",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P021",
+      "programme_id": "PRG-03",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P021",
+      "programme_id": "PRG-06",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P022",
+      "programme_id": "PRG-04",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P022",
+      "programme_id": "PRG-01",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P023",
+      "programme_id": "PRG-05",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P023",
+      "programme_id": "PRG-02",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P024",
+      "programme_id": "PRG-06",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P024",
+      "programme_id": "PRG-03",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P025",
+      "programme_id": "PRG-01",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P025",
+      "programme_id": "PRG-04",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P026",
+      "programme_id": "PRG-02",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P026",
+      "programme_id": "PRG-05",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P027",
+      "programme_id": "PRG-03",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P027",
+      "programme_id": "PRG-06",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P028",
+      "programme_id": "PRG-04",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P028",
+      "programme_id": "PRG-01",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P029",
+      "programme_id": "PRG-05",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P029",
+      "programme_id": "PRG-02",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P030",
+      "programme_id": "PRG-06",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P030",
+      "programme_id": "PRG-03",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P031",
+      "programme_id": "PRG-01",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P031",
+      "programme_id": "PRG-04",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P032",
+      "programme_id": "PRG-02",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P032",
+      "programme_id": "PRG-05",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P033",
+      "programme_id": "PRG-03",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P033",
+      "programme_id": "PRG-06",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P034",
+      "programme_id": "PRG-04",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P034",
+      "programme_id": "PRG-01",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P035",
+      "programme_id": "PRG-05",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P035",
+      "programme_id": "PRG-02",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P036",
+      "programme_id": "PRG-06",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P036",
+      "programme_id": "PRG-03",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P037",
+      "programme_id": "PRG-01",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P037",
+      "programme_id": "PRG-04",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P038",
+      "programme_id": "PRG-02",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P038",
+      "programme_id": "PRG-05",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P039",
+      "programme_id": "PRG-03",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P039",
+      "programme_id": "PRG-06",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P040",
+      "programme_id": "PRG-04",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P040",
+      "programme_id": "PRG-01",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P041",
+      "programme_id": "PRG-05",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P041",
+      "programme_id": "PRG-02",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P042",
+      "programme_id": "PRG-06",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P042",
+      "programme_id": "PRG-03",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P043",
+      "programme_id": "PRG-01",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P043",
+      "programme_id": "PRG-04",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P044",
+      "programme_id": "PRG-02",
+      "due_date": "2026-07-28",
+      "completed_date": "2026-07-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P044",
+      "programme_id": "PRG-05",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P045",
+      "programme_id": "PRG-03",
+      "due_date": "2026-08-28",
+      "completed_date": "2026-08-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P045",
+      "programme_id": "PRG-06",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P046",
+      "programme_id": "PRG-04",
+      "due_date": "2026-09-28",
+      "completed_date": "2026-09-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P046",
+      "programme_id": "PRG-01",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P047",
+      "programme_id": "PRG-05",
+      "due_date": "2026-10-28",
+      "completed_date": "2026-10-21",
+      "pre_score": 50,
+      "post_score": 68
+    },
+    {
+      "person_id": "P047",
+      "programme_id": "PRG-02",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 52,
+      "post_score": 71
+    },
+    {
+      "person_id": "P048",
+      "programme_id": "PRG-06",
+      "due_date": "2026-11-28",
+      "completed_date": "2026-11-21",
+      "pre_score": 54,
+      "post_score": 72
+    },
+    {
+      "person_id": "P048",
+      "programme_id": "PRG-03",
+      "due_date": "2026-06-28",
+      "completed_date": "2026-06-21",
+      "pre_score": 56,
+      "post_score": 75
+    },
+    {
+      "person_id": "P049",
+      "programme_id": "PRG-01",
+      "due_date": "2026-06-28",
+      "completed_date": null,
+      "pre_score": 51,
+      "post_score": null
+    },
+    {
+      "person_id": "P049",
+      "programme_id": "PRG-04",
+      "due_date": "2026-07-28",
+      "completed_date": null,
+      "pre_score": 52,
+      "post_score": null
+    },
+    {
+      "person_id": "P050",
+      "programme_id": "PRG-02",
+      "due_date": "2026-07-28",
+      "completed_date": null,
+      "pre_score": 53,
+      "post_score": null
+    },
+    {
+      "person_id": "P050",
+      "programme_id": "PRG-05",
+      "due_date": "2026-08-28",
+      "completed_date": null,
+      "pre_score": 54,
+      "post_score": null
+    },
+    {
+      "person_id": "P051",
+      "programme_id": "PRG-03",
+      "due_date": "2026-08-28",
+      "completed_date": null,
+      "pre_score": 50,
+      "post_score": null
+    },
+    {
+      "person_id": "P051",
+      "programme_id": "PRG-06",
+      "due_date": "2026-09-28",
+      "completed_date": null,
+      "pre_score": 51,
+      "post_score": null
+    },
+    {
+      "person_id": "P052",
+      "programme_id": "PRG-04",
+      "due_date": "2026-09-28",
+      "completed_date": null,
+      "pre_score": 52,
+      "post_score": null
+    },
+    {
+      "person_id": "P052",
+      "programme_id": "PRG-01",
+      "due_date": "2026-10-28",
+      "completed_date": null,
+      "pre_score": 53,
+      "post_score": null
+    },
+    {
+      "person_id": "P053",
+      "programme_id": "PRG-05",
+      "due_date": "2026-10-28",
+      "completed_date": null,
+      "pre_score": 54,
+      "post_score": null
+    },
+    {
+      "person_id": "P053",
+      "programme_id": "PRG-02",
+      "due_date": "2026-11-28",
+      "completed_date": null,
+      "pre_score": 50,
+      "post_score": null
+    },
+    {
+      "person_id": "P054",
+      "programme_id": "PRG-06",
+      "due_date": "2026-11-28",
+      "completed_date": null,
+      "pre_score": 51,
+      "post_score": null
+    },
+    {
+      "person_id": "P054",
+      "programme_id": "PRG-03",
+      "due_date": "2026-06-28",
+      "completed_date": null,
+      "pre_score": 52,
+      "post_score": null
+    },
+    {
+      "person_id": "P055",
+      "programme_id": "PRG-01",
+      "due_date": "2026-06-28",
+      "completed_date": null,
+      "pre_score": 53,
+      "post_score": null
+    },
+    {
+      "person_id": "P055",
+      "programme_id": "PRG-04",
+      "due_date": "2026-07-28",
+      "completed_date": null,
+      "pre_score": 54,
+      "post_score": null
+    },
+    {
+      "person_id": "P056",
+      "programme_id": "PRG-02",
+      "due_date": "2026-07-28",
+      "completed_date": null,
+      "pre_score": 50,
+      "post_score": null
+    },
+    {
+      "person_id": "P056",
+      "programme_id": "PRG-05",
+      "due_date": "2026-08-28",
+      "completed_date": null,
+      "pre_score": 51,
+      "post_score": null
+    },
+    {
+      "person_id": "P057",
+      "programme_id": "PRG-03",
+      "due_date": "2026-08-28",
+      "completed_date": null,
+      "pre_score": 52,
+      "post_score": null
+    },
+    {
+      "person_id": "P057",
+      "programme_id": "PRG-06",
+      "due_date": "2026-09-28",
+      "completed_date": null,
+      "pre_score": 53,
+      "post_score": null
+    },
+    {
+      "person_id": "P058",
+      "programme_id": "PRG-04",
+      "due_date": "2026-09-28",
+      "completed_date": null,
+      "pre_score": 54,
+      "post_score": null
+    },
+    {
+      "person_id": "P058",
+      "programme_id": "PRG-01",
+      "due_date": "2026-10-28",
+      "completed_date": null,
+      "pre_score": 50,
+      "post_score": null
+    },
+    {
+      "person_id": "P059",
+      "programme_id": "PRG-05",
+      "due_date": "2026-10-28",
+      "completed_date": null,
+      "pre_score": 51,
+      "post_score": null
+    },
+    {
+      "person_id": "P059",
+      "programme_id": "PRG-02",
+      "due_date": "2026-11-28",
+      "completed_date": null,
+      "pre_score": 52,
+      "post_score": null
+    },
+    {
+      "person_id": "P060",
+      "programme_id": "PRG-06",
+      "due_date": "2026-11-28",
+      "completed_date": null,
+      "pre_score": 53,
+      "post_score": null
+    },
+    {
+      "person_id": "P060",
+      "programme_id": "PRG-03",
+      "due_date": "2026-06-28",
+      "completed_date": null,
+      "pre_score": 54,
+      "post_score": null
+    }
+  ],
+  "surveys": [
+    {
+      "session_id": "SES-001",
+      "responses": 20,
+      "positive": 18
+    },
+    {
+      "session_id": "SES-002",
+      "responses": 16,
+      "positive": 14
+    },
+    {
+      "session_id": "SES-003",
+      "responses": 18,
+      "positive": 16
+    },
+    {
+      "session_id": "SES-004",
+      "responses": 20,
+      "positive": 18
+    },
+    {
+      "session_id": "SES-005",
+      "responses": 15,
+      "positive": 13
+    },
+    {
+      "session_id": "SES-006",
+      "responses": 16,
+      "positive": 14
+    },
+    {
+      "session_id": "SES-007",
+      "responses": 20,
+      "positive": 18
+    },
+    {
+      "session_id": "SES-008",
+      "responses": 17,
+      "positive": 15
+    },
+    {
+      "session_id": "SES-009",
+      "responses": 16,
+      "positive": 14
+    },
+    {
+      "session_id": "SES-010",
+      "responses": 20,
+      "positive": 18
+    },
+    {
+      "session_id": "SES-011",
+      "responses": 17,
+      "positive": 15
+    },
+    {
+      "session_id": "SES-012",
+      "responses": 17,
+      "positive": 15
+    },
+    {
+      "session_id": "SES-013",
+      "responses": 20,
+      "positive": 18
+    },
+    {
+      "session_id": "SES-014",
+      "responses": 18,
+      "positive": 16
+    },
+    {
+      "session_id": "SES-015",
+      "responses": 18,
+      "positive": 16
+    },
+    {
+      "session_id": "SES-016",
+      "responses": 22,
+      "positive": 20
+    },
+    {
+      "session_id": "SES-017",
+      "responses": 20,
+      "positive": 18
+    },
+    {
+      "session_id": "SES-018",
+      "responses": 20,
+      "positive": 18
+    }
+  ],
+  "observations": [
+    {
+      "programme_id": "PRG-05",
+      "date": "2026-11-18",
+      "observed": null,
+      "showing_behaviour": null
+    }
+  ],
+  "mandatory": [
+    {
+      "person_id": "P001",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P001",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P002",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P002",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P003",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P003",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P004",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P004",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P005",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P005",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P006",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P006",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P007",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P007",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P008",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P008",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P009",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P009",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P010",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P010",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P011",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P011",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P012",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P012",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P013",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P013",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P014",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P014",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P015",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P015",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P016",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P016",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P017",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P017",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P018",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P018",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P019",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P019",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P020",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P020",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P021",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P021",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P022",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P022",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P023",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P023",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P024",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P024",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P025",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P025",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P026",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P026",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P027",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P027",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P028",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P028",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P029",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P029",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P030",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P030",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P031",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P031",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P032",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P032",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P033",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P033",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P034",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P034",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P035",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P035",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P036",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P036",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P037",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P037",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P038",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P038",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P039",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P039",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P040",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P040",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P041",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P041",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P042",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P042",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P043",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P043",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P044",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P044",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P045",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P045",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P046",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P046",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P047",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P047",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P048",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P048",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P049",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P049",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P050",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P050",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P051",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P051",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P052",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P052",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P053",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P053",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P054",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P054",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P055",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P055",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P056",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P056",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P057",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P057",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P058",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P058",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P059",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P059",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    },
+    {
+      "person_id": "P060",
+      "course_id": "MAND-HS-01",
+      "due_date": "2026-09-30",
+      "expiry_date": "2027-09-30",
+      "status": "overdue"
+    },
+    {
+      "person_id": "P060",
+      "course_id": "MAND-DATA-02",
+      "due_date": "2026-10-31",
+      "expiry_date": "2027-10-31",
+      "status": "compliant"
+    }
+  ],
+  "critical_roles": [
+    {
+      "role_id": "CR-01-STORE-MGR-N",
+      "ready_successor": true,
+      "entered_by_human": true
+    },
+    {
+      "role_id": "CR-02-STORE-MGR-M",
+      "ready_successor": true,
+      "entered_by_human": true
+    },
+    {
+      "role_id": "CR-03-STORE-MGR-S",
+      "ready_successor": false,
+      "entered_by_human": true
+    },
+    {
+      "role_id": "CR-04-OPS-LEAD-N",
+      "ready_successor": true,
+      "entered_by_human": true
+    },
+    {
+      "role_id": "CR-05-OPS-LEAD-M",
+      "ready_successor": true,
+      "entered_by_human": true
+    },
+    {
+      "role_id": "CR-06-OPS-LEAD-S",
+      "ready_successor": true,
+      "entered_by_human": true
+    },
+    {
+      "role_id": "CR-07-STOCK-LEAD-N",
+      "ready_successor": false,
+      "entered_by_human": true
+    },
+    {
+      "role_id": "CR-08-STOCK-LEAD-M",
+      "ready_successor": true,
+      "entered_by_human": true
+    },
+    {
+      "role_id": "CR-09-SAFETY-LEAD-S",
+      "ready_successor": true,
+      "entered_by_human": true
+    },
+    {
+      "role_id": "CR-10-MERCH-LEAD-ALL",
+      "ready_successor": true,
+      "entered_by_human": true
+    }
+  ],
+  "vacancies": [
+    {
+      "role_id": "VAC-01-SHIFT-SUP",
+      "filled_date": "2026-06-14",
+      "internal": true
+    },
+    {
+      "role_id": "VAC-02-DEPT-LEAD",
+      "filled_date": "2026-06-25",
+      "internal": false
+    },
+    {
+      "role_id": "VAC-03-SHIFT-SUP",
+      "filled_date": "2026-07-12",
+      "internal": true
+    },
+    {
+      "role_id": "VAC-04-STOCK-LEAD",
+      "filled_date": "2026-07-29",
+      "internal": false
+    },
+    {
+      "role_id": "VAC-05-DEPT-LEAD",
+      "filled_date": "2026-08-18",
+      "internal": true
+    },
+    {
+      "role_id": "VAC-06-STORE-MGR",
+      "filled_date": "2026-09-04",
+      "internal": false
+    },
+    {
+      "role_id": "VAC-07-SHIFT-SUP",
+      "filled_date": "2026-09-21",
+      "internal": true
+    },
+    {
+      "role_id": "VAC-08-OPS-LEAD",
+      "filled_date": "2026-10-10",
+      "internal": false
+    },
+    {
+      "role_id": "VAC-09-SHIFT-SUP",
+      "filled_date": "2026-11-03",
+      "internal": true
+    },
+    {
+      "role_id": "VAC-10-DEPT-LEAD",
+      "filled_date": "2026-11-22",
+      "internal": false
+    }
+  ],
+  "budgets": [
+    {
+      "month": "2026-06",
+      "planned": 20000,
+      "actual": 20800
+    },
+    {
+      "month": "2026-07",
+      "planned": 20000,
+      "actual": 21400
+    },
+    {
+      "month": "2026-08",
+      "planned": 20000,
+      "actual": 21800
+    },
+    {
+      "month": "2026-09",
+      "planned": 20000,
+      "actual": 22000
+    },
+    {
+      "month": "2026-10",
+      "planned": 20000,
+      "actual": 21600
+    },
+    {
+      "month": "2026-11",
+      "planned": 20000,
+      "actual": 22000
+    }
+  ],
+  "learning_hours": [
+    {
+      "month": "2026-06",
+      "hours": 186,
+      "headcount": 60
+    },
+    {
+      "month": "2026-07",
+      "hours": 192,
+      "headcount": 60
+    },
+    {
+      "month": "2026-08",
+      "hours": 180,
+      "headcount": 60
+    },
+    {
+      "month": "2026-09",
+      "hours": 198,
+      "headcount": 60
+    },
+    {
+      "month": "2026-10",
+      "hours": 192,
+      "headcount": 60
+    },
+    {
+      "month": "2026-11",
+      "hours": 204,
+      "headcount": 60
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "GAP-01",
+      "impact": 5,
+      "urgency": 4,
+      "size": 4,
+      "people": 5
+    },
+    {
+      "gap_id": "GAP-02",
+      "impact": 5,
+      "urgency": 4,
+      "size": 3,
+      "people": 4
+    },
+    {
+      "gap_id": "GAP-03",
+      "impact": 4,
+      "urgency": 4,
+      "size": 3,
+      "people": 4
+    },
+    {
+      "gap_id": "GAP-04",
+      "impact": 4,
+      "urgency": 3,
+      "size": 3,
+      "people": 3
+    },
+    {
+      "gap_id": "GAP-05",
+      "impact": 3,
+      "urgency": 3,
+      "size": 2,
+      "people": 4
+    },
+    {
+      "gap_id": "GAP-06",
+      "impact": 3,
+      "urgency": 2,
+      "size": 2,
+      "people": 3
+    }
+  ],
+  "trainer_observations": [
+    {
+      "observation_id": "OBS-T01-01",
+      "trainer_id": "T-01",
+      "observer_id": "OBS-01",
+      "programme_id": "PRG-01",
+      "session_date": "2026-11-18",
+      "entered_by_human": true,
+      "scores": {
+        "preparation": 4,
+        "objectives": 4,
+        "content_accuracy": 4,
+        "questioning": 3,
+        "practice": 4,
+        "inclusion": 4,
+        "time_control": 3,
+        "learning_check": 4
+      },
+      "strengths_note": "Clear opening framing with ARCS hook and strong 60% applied role-play facilitation.",
+      "development_note": "Tighten transition cue between Module 2 and Module 3 to save 3 minutes.",
+      "recorded_at": "2026-11-18T16:15:00.000Z"
+    },
+    {
+      "observation_id": "OBS-T02-01",
+      "trainer_id": "T-02",
+      "observer_id": "OBS-01",
+      "programme_id": "PRG-01",
+      "session_date": "2026-11-21",
+      "entered_by_human": true,
+      "scores": {
+        "preparation": 3,
+        "objectives": 3,
+        "content_accuracy": 4,
+        "questioning": 2,
+        "practice": 3,
+        "inclusion": 3,
+        "time_control": 2,
+        "learning_check": 3
+      },
+      "strengths_note": "Accurate product-pairing knowledge and supportive tone during floor role-plays.",
+      "development_note": "Used closed yes/no questions in debrief and overran Module 1 by 7 minutes.",
+      "recorded_at": "2026-11-21T15:30:00.000Z"
+    },
+    {
+      "observation_id": "OBS-T02-02",
+      "trainer_id": "T-02",
+      "observer_id": "OBS-02",
+      "programme_id": "PRG-01",
+      "session_date": "2026-11-24",
+      "entered_by_human": true,
+      "scores": {
+        "preparation": 4,
+        "objectives": 3,
+        "content_accuracy": 4,
+        "questioning": 4,
+        "practice": 3,
+        "inclusion": 4,
+        "time_control": 3,
+        "learning_check": 3
+      },
+      "strengths_note": "Improved open questioning and checked quieter associates at back of room.",
+      "development_note": "Keep final learning check timed so all pairs receive rubric feedback before close.",
+      "recorded_at": "2026-11-24T17:05:00.000Z"
+    }
+  ],
+  "tasks": [],
+  "agent_outputs": [],
+  "approvals": [],
+  "runs": [],
+  "audit_logs": []
+}
